@@ -2,6 +2,9 @@
 
 # ♾️ Math2Code: Geliştiriciler İçin Pratik Matematik Rehberi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Matematik, evrenin yazıldığı dildir."** - Galileo Galilei  
 > **"Kod ise o dili konuşmanın modern yoludur."** - Math2Code Prensibi
 
